@@ -25,6 +25,25 @@ bodega = {
 
 
 
+
+
+def mostrar_menu():
+    
+  print("========== MENÚ PRINCIPAL ==========")
+  print("1. Unidades por categoría")
+  print("2. Búsqueda de herramientas por rango de precio")
+  print("3. Actualizar precio de herramienta")
+  print("4. Agregar herramienta")
+  print("5. Eliminar herramienta")
+  print("6. Salir")
+  print("====================================")
+  
+
+
+
+
+
+
 def leer_opcion():
 
   numero = 0
@@ -34,9 +53,11 @@ def leer_opcion():
       numero = int(input("Ingrese opción: "))
       if numero < 1 or numero >6:
         print("Ingrese un valor en el rango (1/6)")
+        return 
 
     except ValueError:
       print("Ingrese un valor entero")
+      return
 
   return numero
 
@@ -59,6 +80,56 @@ def unidades_categoria(dato, stock, categoria):
     if dato[clave][1].lower() == categoria.lower():
       total += stock[clave][1]
 
-  print()
+  print("El total de unidades disponibles es: ", total)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+opcion = 0
+while opcion != 6:
+  
+  mostrar_menu()
+  opcion = leer_opcion()
+
+  if opcion == 1:
+
+    categoria = input("Ingrese categoría a consultar: ").upper()
+    unidades_categoria(herramientas, bodega, categoria)
+
+  elif opcion == 2:
+    pass
+  elif opcion == 3:
+    pass
+  elif opcion == 4:
+    pass
+  elif opcion == 5:
+    pass
+  
+
+print("Programa finalizado.")
+
+
 
 

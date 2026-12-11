@@ -84,29 +84,6 @@ def unidades_categoria(dato, stock, categoria):
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 opcion = 0
 while opcion != 6:
   
@@ -119,13 +96,23 @@ while opcion != 6:
     unidades_categoria(herramientas, bodega, categoria)
 
   elif opcion == 2:
-    pass
+       
+       try:
+           p_min = int(input("Ingrese precio mínimo: "))
+       except ValueError:
+         print("Debe ingresar valores enteros ")
+
+       try:
+          p_max = int(input("Ingrese precío maximo: "))
+       except ValueError:
+         print("Debe ingresar valores enteros ")
+         
   elif opcion == 3:
-    pass
+    print("En mantenimiento")
   elif opcion == 4:
-    pass
+    print("En mantenimiento")
   elif opcion == 5:
-    pass
+    print("En mantenimiento")
   
 
 print("Programa finalizado.")
